@@ -153,3 +153,46 @@ span {
   align-items: center;
   gap: 12px;
 }
+
+.album-link {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.album {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  gap: 20px;
+}
+
+.album-link button {
+  opacity: 0;
+  transition:
+    opacity 0.2s ease-in,
+    transform 0.2s ease-in;
+}
+
+.album-link:hover button,
+.album-link:focus button,
+.album-link:focus-within button {
+  opacity: 1;
+}
+
+.album-carousel {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.album-carousel svg {
+  width: 30px;
+  height: 30px;
+}
+.album-carousel button:first-of-type svg {
+  transform: rotate(180deg);
+}
